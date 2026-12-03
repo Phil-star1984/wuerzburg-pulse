@@ -1,10 +1,14 @@
 # Würzburg Pulse
 
-**Daten, die jeden Tag durch die Stadt laufen, als Licht.**
+**Wir können keine Daten nicht produzieren.**
 
 [wuerzburg-pulse.vercel.app](https://wuerzburg-pulse.vercel.app)
 
-Würzburg misst sich ständig selbst: die Luft an den Wetterstationen, die Räder an den Zählstellen, die Autos in der Jahresstatistik. Die Zahlen liegen offen im [Open Data Portal Würzburg](https://opendata.wuerzburg.de). Würzburg Pulse holt sie dort ab und macht sie sichtbar, statt sie in einer Tabelle liegen zu lassen.
+Daten sind für diese Zeit unverzichtbar geworden. Sie ordnen Verkehr, Wetter, Verwaltung, Erinnerung. Sie entscheiden mit, wie eine Stadt sich versteht. Und sie sind längst keine besondere Handlung mehr, die jemand bewusst beginnt. Sie entstehen, sobald jemand da ist.
+
+Ein Atemzug kühlt die Luft an einer Station. Ein Rad überquert eine Zählstelle. Ein Jahr schreibt sich in die Statistik der Fahrzeuge. Nichts davon verlangt, dass wir „Daten erzeugen“ wollen. Wir erzeugen sie, indem wir leben. Die Stadt ist davon voll, auch dort, wo niemand hinsieht: in der Stunde vor dem Morgengrauen, im Wind über dem Main, in einer Zahl, die erst am Jahresende jemand ausliest. Uns umgeben Daten vollständig. Es gibt keinen Außenbereich, in dem wir spurlos bleiben.
+
+Würzburg Pulse ist dafür geschaffen, genau das sichtbar zu machen. Die Messungen liegen offen im [Open Data Portal Würzburg](https://opendata.wuerzburg.de), öffentlich, abfragbar, meist ungesehen. Die Seite holt sie ab und gibt ihnen eine Gestalt: Licht, Bewegung, Zeit. Was den Tag über als unsichtbare Spur mitläuft, wird für einen Moment eine Stadt, die man ansehen kann.
 
 Drei Szenen, eine Stadt. Die Seite wechselt von allein. Mit den Tasten unten oder den Pfeiltasten springst du selbst.
 
