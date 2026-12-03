@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Würzburg Pulse zeigt Wetter, Fahrradzählung und Kraftfahrzeuge aus dem Open-Data-Portal der Stadt Würzburg.">
+<meta name="theme-color" content="#05060a">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Würzburg Pulse</title>
+<link rel="preload" href="/fonts/space-grotesk-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css?v=5">
+</head>
+<body>
+<canvas id="c" aria-label="Generative Visualisierung von Würzburger Open Data" role="img"></canvas>
+<div id="veil"></div>
+<div class="hud" id="head"><div id="num"></div><h1 id="title"></h1><div id="sub"></div><p id="how"></p></div>
+<div class="hud" id="stats"></div>
+<div class="hud" id="big"></div>
+<div class="hud" id="ticker" aria-hidden="true"></div>
+<nav class="hud" id="nav" aria-label="Szenen"></nav>
+<div id="bar"></div>
+<div class="hud" id="foot">
+  <span class="by">Erschaffen von <b>Million Painter Phil Splash</b></span>
+  <span>Daten: <a href="https://opendata.wuerzburg.de" target="_blank" rel="noopener noreferrer">Open Data Portal Würzburg</a> · Stadt Würzburg</span>
+</div>
+<script src="/app.js?v=5" defer></script>
+</body>
+</html>
